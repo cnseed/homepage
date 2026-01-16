@@ -1,0 +1,55 @@
+{
+    "id": "salvia",
+    "name": "사루비아",
+    "nameEn": "Salvia",
+    "category": "flower",
+    "categoryName": "꽃씨앗",
+    "tagline": "여름부터 가을까지 정원을 붉게 물들이는 선명한 정열의 꽃",
+    "price": 3000,
+    "originalPrice": null,
+    "badge": "new",
+    "image": "images/salvia.jpg",
+    
+    "specs": [
+      { "label": "학명", "value": "<em>Salvia splendens</em> Ker" },
+      { "label": "품종", "value": "Scarlet king" },
+      { "label": "과명", "value": "꿀풀과" },
+      { "label": "꽃말", "value": "불타는 나의 마음, 정열, 지혜" },
+      { "label": "파종기", "value": "3월 중순 ~ 4월" },
+      { "label": "개화기", "value": "7월 중순 ~ 10월 초순" },
+      { "label": "원산지", "value": "중국" }
+    ],
+    
+    "features": [
+      {
+        "title": "선명한 적색의 미학",
+        "description": "여름부터 가을까지 녹색의 잎과 대비되는 선명한 적색의 꽃이 피어나 정원에 생기를 불어넣습니다."
+      },
+      {
+        "title": "풍성한 개화",
+        "description": "많은 화수가 차례로 올라와 오랫동안 아름다운 모습을 감상할 수 있습니다."
+      },
+      {
+        "title": "강렬한 존재감",
+        "description": "불타는 정열을 상징하는 레드 컬러는 어떤 정원에서도 확실한 포인트가 되어줍니다."
+      }
+    ],
+    
+    "growingSteps": [
+      {
+        "step": 1,
+        "title": "온도 관리 및 파종",
+        "description": "약 25℃ 정도의 높은 온도를 필요로 하므로 햇볕이 잘 드는 곳에서 파종을 시작하세요."
+      },
+      {
+        "step": 2,
+        "title": "적절한 정식 시기",
+        "description": "본엽이 5~6매 정도 자랐을 때 30cm 간격으로 정성스럽게 옮겨 심어줍니다."
+      },
+      {
+        "step": 3,
+        "title": "수분 및 배수 관리",
+        "description": "건조하지 않도록 주의하고 물이 잘 빠지도록 관리하는 것이 중요합니다."
+      }
+    ]
+  }

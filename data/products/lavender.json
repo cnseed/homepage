@@ -1,0 +1,54 @@
+{
+  "id": "lavender",
+  "name": "라벤다",
+  "nameEn": "True Lavender",
+  "category": "herb",
+  "categoryName": "허브씨앗",
+  "tagline": "숙면과 휴식을 선사하는 프리미엄 허브",
+  "price": 4500,
+  "originalPrice": null,
+  "badge": "best",
+  "image": "images/lavender.jpg",
+  
+  "specs": [
+    { "label": "학명", "value": "<em>Lavandula angustifolia</em>" },
+    { "label": "영명", "value": "True Lavender (트루 라벤다)" },
+    { "label": "생육형태", "value": "다년생" },
+    { "label": "적정온도", "value": "12~21℃" },
+    { "label": "식물크기", "value": "약 45cm" },
+    { "label": "원산지", "value": "네덜란드" }
+  ],
+  
+  "features": [
+    {
+      "title": "마음의 평온",
+      "description": "허브 중 가장 사랑받는 품종으로, 정신을 편안하게 하여 숙면과 정서 안정에 도움을 줍니다."
+    },
+    {
+      "title": "천연 건강 도우미",
+      "description": "살균 및 소독 작용이 있으며, 피부 세포 활성화와 피로 회복, 긴장 완화에 효과적입니다."
+    },
+    {
+      "title": "다양한 활용",
+      "description": "기침이나 감기 증상 완화에도 도움을 주어 차나 방향제로 활용하기 좋습니다."
+    }
+  ],
+  
+  "growingSteps": [
+    {
+      "step": 1,
+      "title": "발아 시기",
+      "description": "씨앗이 싹을 틔울 때까지는 절대로 물을 말리지 마세요. 촉촉한 환경을 유지해 주세요."
+    },
+    {
+      "step": 2,
+      "title": "물 주기",
+      "description": "싹이 튼 후에는 물을 자주 주되, 뿌리가 썩지 않도록 약간 건조하게 관리하는 것이 포인트입니다."
+    },
+    {
+      "step": 3,
+      "title": "개화",
+      "description": "파종 후 약 3~4개월이면 아름다운 보랏빛 꽃을 감상할 수 있습니다."
+    }
+  ]
+}

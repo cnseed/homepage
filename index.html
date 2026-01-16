@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>청농 | 자연을 심는 행복</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- 배경 장식 -->
+    <div class="bg-decoration">
+        <div class="leaf leaf-1"></div>
+        <div class="leaf leaf-2"></div>
+        <div class="leaf leaf-3"></div>
+    </div>
+
+    <!-- 헤더 -->
+    <header class="header">
+        <div class="container">
+            <a href="#home" class="logo">
+                <img src="images/logo.svg" alt="청농" class="logo-img">
+            </a>
+            <nav class="nav">
+                <a href="#home">홈</a>
+                <a href="#products">상품</a>
+                <a href="#about">소개</a>
+                <a href="#contact">문의</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-btn">
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 히어로 섹션 -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-tagline">Premium Seeds Since 1995</p>
+            <h1 class="hero-title">
+                <span class="title-line">자연을 심는</span>
+                <span class="title-line accent">작은 행복</span>
+            </h1>
+            <p class="hero-subtitle">
+                정성껏 선별한 프리미엄 씨앗으로<br>
+                당신만의 정원을 시작하세요
+            </p>
+            <div class="hero-actions">
+                <a href="#products" class="hero-cta">상품 둘러보기</a>
+                <a href="#about" class="hero-cta-secondary">브랜드 스토리</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- 카테고리 섹션 -->
+    <section id="products" class="categories-section">
+        <div class="container">
+            <h2 class="section-title">카테고리</h2>
+            <p class="section-desc">원하시는 카테고리를 선택해보세요</p>
+
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="all">전체</button>
+                <button class="category-tab" data-category="vegetable">채소</button>
+                <button class="category-tab" data-category="sprout">새싹</button>
+                <button class="category-tab" data-category="baby">베이비 씨앗</button>
+                <button class="category-tab" data-category="herb">허브씨앗</button>
+                <button class="category-tab" data-category="flower">꽃 씨앗</button>
+                <button class="category-tab" data-category="grass">잔디씨앗</button>
+                <button class="category-tab" data-category="bulk">대용량</button>
+                <button class="category-tab" data-category="nutrient">식물 영양제</button>
+                <button class="category-tab" data-category="pesticide">살충제</button>
+                <button class="category-tab" data-category="supplies">원예자재</button>
+                <button class="category-tab" data-category="pot">화분받침대</button>
+                <button class="category-tab" data-category="herbal">한방약초</button>
+                <button class="category-tab" data-category="set">새싹 세트</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 상품 그리드 -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid" id="productsGrid">
+                <!-- 상품이 JavaScript로 렌더링됩니다 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 특징 섹션 -->
+    <section id="about" class="features-section">
+        <div class="container">
+            <p class="section-label">Why Choose Us</p>
+            <h2 class="section-title">청농만의 특별함</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path
+                                d="M12 2L12 6M12 22L12 18M4.93 4.93L7.76 7.76M19.07 19.07L16.24 16.24M2 12L6 12M22 12L18 12M4.93 19.07L7.76 16.24M19.07 4.93L16.24 7.76" />
+                            <circle cx="12" cy="12" r="4" />
+                        </svg>
+                    </div>
+                    <h3>프리미엄 품질</h3>
+                    <p>엄격한 품질 검사를 통과한 최상급 씨앗만을 엄선합니다</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                            <polyline points="3.27,6.96 12,12.01 20.73,6.96" />
+                            <line x1="12" y1="22.08" x2="12" y2="12" />
+                        </svg>
+                    </div>
+                    <h3>신선 배송</h3>
+                    <p>주문 후 24시간 이내 신선하게 포장하여 발송합니다</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            <path d="M9 12l2 2 4-4" />
+                        </svg>
+                    </div>
+                    <h3>친환경 포장</h3>
+                    <p>자연을 생각하는 친환경 포장재를 사용합니다</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                            <path d="M8 9h8M8 13h6" />
+                        </svg>
+                    </div>
+                    <h3>전문 상담</h3>
+                    <p>재배 전문가의 1:1 맞춤 상담을 제공합니다</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/logo.svg" alt="청농" class="footer-logo-img">
+                    <p class="footer-tagline">자연을 심는 행복, 청농과 함께</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>고객센터</h4>
+                        <p>전화: 1588-0000</p>
+                        <p>이메일: help@cnseed.kr</p>
+                        <p>운영시간: 평일 09:00 - 18:00</p>
+                    </div>
+                    <div class="footer-column">
+                        <h4>회사정보</h4>
+                        <p>상호: 청농</p>
+                        <p>대표: 홍길동</p>
+                        <p>사업자등록번호: 123-45-67890</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 청농. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

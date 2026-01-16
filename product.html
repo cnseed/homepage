@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>상품 상세 | 청농</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="product-detail.css">
+</head>
+
+<body>
+    <!-- 헤더 -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="청농" class="logo-img">
+            </a>
+            <nav class="nav">
+                <a href="index.html#home">홈</a>
+                <a href="index.html#products">상품</a>
+                <a href="index.html#about">소개</a>
+                <a href="index.html#contact">문의</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-btn">
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 상세 페이지 -->
+    <main class="product-detail-page">
+        <div class="container">
+            <!-- 브레드크럼 -->
+            <nav class="breadcrumb">
+                <a href="index.html">홈</a>
+                <span>/</span>
+                <a href="index.html#products" id="breadcrumbCategory">카테고리</a>
+                <span>/</span>
+                <span class="current" id="breadcrumbCurrent">상품명</span>
+            </nav>
+
+            <!-- 상품 콘텐츠 (JavaScript로 렌더링) -->
+            <div id="productContent">
+                <div class="loading">
+                    <p>상품 정보를 불러오는 중...</p>
+                </div>
+            </div>
+
+            <!-- 추천 상품 섹션 (사용 안 함)
+            <section class="recommended-section">
+                <h2 class="recommended-title">이런 상품은 어떠세요?</h2>
+                <div class="recommended-grid">
+                    <a href="product.html?id=lavender" class="recommended-card" data-current="lavender">
+                        <div class="recommended-image">
+                            <img src="images/lavender.jpg" alt="라벤다"
+                                onerror="this.src='https://images.unsplash.com/photo-1499013819532-e4ff41b00669?w=400&q=80'">
+                        </div>
+                        <div class="recommended-info">
+                            <span class="recommended-category">허브씨앗</span>
+                            <h3>라벤다</h3>
+                            <p class="recommended-price">4,500원</p>
+                        </div>
+                    </a>
+                    <a href="product.html?id=salvia" class="recommended-card" data-current="salvia">
+                        <div class="recommended-image">
+                            <img src="images/salvia.jpg" alt="사루비아"
+                                onerror="this.src='https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=400&q=80'">
+                        </div>
+                        <div class="recommended-info">
+                            <span class="recommended-category">꽃씨앗</span>
+                            <h3>사루비아</h3>
+                            <p class="recommended-price">3,000원</p>
+                        </div>
+                    </a>
+                    <a href="product.html?id=kids-set" class="recommended-card" data-current="kids-set">
+                        <div class="recommended-image">
+                            <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=400&q=80"
+                                alt="씨앗친구 성장일기">
+                        </div>
+                        <div class="recommended-info">
+                            <span class="recommended-category">새싹 세트</span>
+                            <h3>씨앗친구 성장일기</h3>
+                            <p class="recommended-price"><span class="original">39,900원</span> 29,900원</p>
+                        </div>
+                    </a>
+                </div>
+            </section>
+            -->
+
+            <!-- 공통 배송/교환 정보 -->
+            <section class="shipping-section" id="shippingSection">
+                <div class="shipping-grid">
+                    <div class="shipping-card">
+                        <h3>배송 정보</h3>
+                        <ul>
+                            <li><strong>배송비</strong>3만원 이상 무료 / 미만 3,000원</li>
+                            <li><strong>배송사</strong>CJ대한통운</li>
+                            <li><strong>출고</strong>평일 오후 2시 이전 주문 당일 출고</li>
+                            <li><strong>배송일</strong>평균 1-3일 소요</li>
+                        </ul>
+                    </div>
+                    <div class="shipping-card">
+                        <h3>교환/환불 안내</h3>
+                        <ul>
+                            <li><strong>가능</strong>상품 수령 후 7일 이내, 미개봉 상태</li>
+                            <li><strong>특별</strong>씨앗 개봉 후에도 발아 실패 시 환불 가능</li>
+                            <li><strong>처리</strong>환불 신청 후 2-3일 내</li>
+                            <li><strong>문의</strong>1588-0000 / @청농</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/logo.svg" alt="청농" class="footer-logo-img">
+                    <p class="footer-tagline">자연을 심는 행복, 청농과 함께</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>고객센터</h4>
+                        <p>전화: 1588-0000</p>
+                        <p>이메일: help@cnseed.kr</p>
+                        <p>운영시간: 평일 09:00 - 18:00</p>
+                    </div>
+                    <div class="footer-column">
+                        <h4>회사정보</h4>
+                        <p>상호: 청농</p>
+                        <p>대표: 홍길동</p>
+                        <p>사업자등록번호: 123-45-67890</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 청농. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="product-detail.js"></script>
+</body>
+
+</html>
